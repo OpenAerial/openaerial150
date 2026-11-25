@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "openaerial150",
+  "name": "openaerial150",
+  "organization": "OpenAerial",
+  "status": "design-and-integration",
+  "release_status": "not-released",
+  "architecture": {
+    "flight_stack": "PX4",
+    "companion_framework": "ROS 2",
+    "px4_version": null,
+    "ros_distribution": null,
+    "jetpack_version": null,
+    "ubuntu_version": null,
+    "px4_ros_transport": null
+  },
+  "reference_platform": {
+    "name": "Sunray-150",
+    "manufacturer": "YunDrone",
+    "url": "https://www.yundrone.cn/products/Sunray150",
+    "scope": "platform-form-and-modular-layout-reference"
+  },
+  "hardware": [
+    {
+      "id": "OA150-FRAME",
+      "role": "airframe",
+      "manufacturer": "OpenAerial",
+      "model": "openaerial150 airframe",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "original-design",
+      "status": "design-files-pending",
+      "publication_scope": [
+        "editable-cad",
+        "assembly",
+        "step",
+        "engineering-drawings"
+      ],
+      "source_url": null
+    },
+    {
+      "id": "OA150-PDB",
+      "role": "power-distribution",
+      "manufacturer": "OpenAerial",
+      "model": "openaerial150 power distribution board",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "original-design",
+      "status": "design-files-pending",
+      "publication_scope": [
+        "schematic-source",
+        "pcb-source",
+        "design-libraries",
+        "detailed-drawings",
+        "board-bom",
+        "fabrication-files"
+      ],
+      "source_url": null
+    },
+    {
+      "id": "OA150-COMPUTE",
+      "role": "companion-module",
+      "manufacturer": "NVIDIA",
+      "model": "Jetson Orin NX",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "purchased",
+      "sku": null,
+      "revision": null,
+      "memory_gb": null,
+      "source_url": "https://developer.nvidia.com/embedded/jetson-orin",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-CARRIER",
+      "role": "companion-carrier",
+      "manufacturer": "DAMIAO",
+      "model": "Orin NX carrier board",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "purchased",
+      "sku": null,
+      "revision": null,
+      "source_url": "https://github.com/dmBots/orin-board",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-FC",
+      "role": "flight-controller",
+      "manufacturer": "MicoAir",
+      "model": "MicoAir743v2",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "purchased",
+      "revision": null,
+      "firmware_family": "PX4",
+      "firmware_version": null,
+      "firmware_target": null,
+      "source_url": "https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-ESC",
+      "role": "esc",
+      "manufacturer": "MicoAir",
+      "model": "60A ESC",
+      "quantity": 1,
+      "quantity_status": "planned-module-count-not-channel-count",
+      "source_type": "purchased",
+      "sku": null,
+      "revision": null,
+      "firmware_family": null,
+      "source_url": "https://micoair.com/esc/",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-RC",
+      "role": "receiver",
+      "manufacturer": null,
+      "model": "ELRS receiver",
+      "quantity": 1,
+      "quantity_status": "planned",
+      "source_type": "purchased",
+      "sku": null,
+      "frequency_band": null,
+      "output_protocol": null,
+      "source_url": "https://www.expresslrs.org/",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-LIDAR-S",
+      "role": "lidar",
+      "manufacturer": "Livox",
+      "model": "Mid-360S",
+      "quantity": 1,
+      "quantity_status": "per-selected-configuration",
+      "source_type": "purchased",
+      "configuration": "mid360s",
+      "selection": "default",
+      "source_url": "https://www.livoxtech.com/mid-360s/specs",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-LIDAR-L",
+      "role": "lidar",
+      "manufacturer": "Livox",
+      "model": "Mid-360L",
+      "quantity": 1,
+      "quantity_status": "per-selected-configuration",
+      "source_type": "purchased",
+      "configuration": "mid360l",
+      "selection": "alternative",
+      "source_url": "https://www.livoxtech.com/mid-360l/specs",
+      "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-CAMERA",
+      "role": "depth-camera",
+      "manufacturer": "RealSense",
+      "model": "D435i",
+      "quantity": 1,
+      "quantity_status": "only-when-option-enabled",
+      "source_type": "purchased",
+      "selection": "optional",
+      "source_url": "https://github.com/realsenseai/realsense-ros",
+      "status": "selected-not-validated"
+    }
+  ],
+  "configuration": {
+    "default_lidar": "mid360s",
+    "lidar_choices": [
+      "mid360s",
+      "mid360l"
+    ],
+    "lidar_choice_rule": "exactly-one",
+    "optional_mounts": [
+      "d435i"
+    ]
+  },
+  "planned_tutorials": [
+    "jetson-setup",
+    "px4-ros2",
+    "lidar",
+    "fast-lio",
+    "d435i"
+  ],
+  "pending_selections": [
+    "frame dimensions and mass",
+    "motors and propellers",
+    "battery",
+    "storage",
+    "cooling",
+    "fasteners and cable harnesses",
+    "Orin NX SKU",
+    "DAMIAO carrier revision",
+    "MicoAir 60A ESC SKU and firmware",
+    "ELRS receiver model and frequency band"
+  ],
+  "validation": {
+    "bench": "not-started",
+    "simulation": "not-started",
+    "flight": "not-started"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "product": "openaerial150",
+  "version": null,
+  "status": "draft",
+  "source_ref": null,
+  "selection_manifest": "product.json",
+  "hardware_revisions": {
+    "mechanical": null,
+    "power_distribution": null
+  },
+  "firmware": {
+    "target": null,
+    "version": null
+  },
+  "software": {
+    "jetpack": null,
+    "ubuntu": null,
+    "ros2": null,
+    "fast_lio_source": null,
+    "fast_lio_commit": null
+  },
+  "artifacts": [],
+  "validation_reports": []
+}
