@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-26",
+  "environment": "WSL 2, Ubuntu 22.04, ROS 2 Humble, Gazebo Sim 8.13.0",
+  "px4_version": "v1.16.0",
+  "mode": "headless",
+  "runs": [
+    {
+      "id": "run.8I8YDdqu",
+      "pass": true,
+      "phase": "landed",
+      "reason": null,
+      "goal_error_m": 0.2856579189822764,
+      "min_obstacle_clearance_m": 0.9660703421845864,
+      "ev_fusion_samples": 26,
+      "gnss_fusion_samples": 0,
+      "messages": {
+        "truth": 2054,
+        "flags": 45,
+        "status": 95,
+        "land": 91,
+        "local": 3879,
+        "lio": 349,
+        "cloud": 349,
+        "plan": 14,
+        "setpoint": 3133
+      }
+    },
+    {
+      "id": "run.GbYUsUyj",
+      "pass": true,
+      "phase": "landed",
+      "reason": null,
+      "goal_error_m": 0.26863401367977807,
+      "min_obstacle_clearance_m": 0.7381551518110115,
+      "ev_fusion_samples": 26,
+      "gnss_fusion_samples": 0,
+      "messages": {
+        "truth": 2034,
+        "flags": 44,
+        "land": 77,
+        "status": 94,
+        "local": 3830,
+        "lio": 343,
+        "cloud": 343,
+        "plan": 13,
+        "setpoint": 3027
+      }
+    }
+  ]
+}

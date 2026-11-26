@@ -2,6 +2,6 @@
 
 [中文](README.md) | [English](README.en.md)
 
-用于后续与实机版本对应的模型、传感器、场景和任务。仿真工具与版本待确定，当前没有已验证的仿真环境。
+[PX4 + FAST-LIO2 + EGO-Planner 室内 Demo](px4-lio-ego/README.md) 提供 WSL 2 和原生 Ubuntu 22.04 的构建、运行与验收入口。
 
 仅在来源与适用配置明确后加入既有研究成果；每个模型记录结构修订、坐标、质量惯量来源和已知差异。
