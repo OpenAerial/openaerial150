@@ -9,19 +9,47 @@ models="$px4/Tools/simulation/gz/models"
 agent="$base/agent-install/bin/MicroXRCEAgent"
 bridge="$base/bridge-build/oa150_gz_bridge"
 mode=${1:---headless}
+build_option=${2:-}
+usage() {
+    echo "Usage: bash run.sh [--headless|--gui] [--build-if-needed]"
+}
+if [[ "$mode" == "--help" ]]; then
+    usage
+    exit 0
+fi
+if (( $# > 2 )) || [[ -n "$build_option" && "$build_option" != "--build-if-needed" ]]; then
+    usage >&2
+    exit 2
+fi
 case "$mode" in
     --headless|--gui) ;;
-    *) echo "Usage: bash run.sh [--headless|--gui]" >&2; exit 2 ;;
+    *) usage >&2; exit 2 ;;
 esac
-for program in "$build/bin/px4" "$agent" "$bridge" \
-    "$base/ws/install/lib/xq_fast_lio/fastlio_mapping" \
-    "$base/ws/install/lib/ego_planner/ego_planner_node" \
-    "$base/ws/install/lib/ego_planner/traj_server"; do
-    if [[ ! -x "$program" ]]; then
-        echo "Missing $program. Run bash setup.sh first." >&2
+if [[ "$mode" == "--gui" && -z ${DISPLAY:-} && -z ${WAYLAND_DISPLAY:-} ]]; then
+    echo "Gazebo GUI needs a desktop session or WSLg. Use --headless without a display." >&2
+    exit 1
+fi
+check_programs() {
+    local program
+    for program in "$build/bin/px4" "$agent" "$bridge" \
+        "$base/ws/install/lib/xq_fast_lio/fastlio_mapping" \
+        "$base/ws/install/lib/ego_planner/ego_planner_node" \
+        "$base/ws/install/lib/ego_planner/traj_server"; do
+        if [[ ! -x "$program" ]]; then
+            echo "Missing $program." >&2
+            return 1
+        fi
+    done
+}
+if ! check_programs; then
+    if [[ "$build_option" != "--build-if-needed" ]]; then
+        echo "Run bash setup.sh first." >&2
         exit 1
     fi
-done
+    echo "Building the simulation dependencies."
+    bash "$demo/setup.sh"
+    check_programs
+fi
 if [[ $(git -C "$px4" rev-parse HEAD) != "$PX4_REV" ]]; then
     echo "PX4 checkout is not at the demo revision ($PX4_REV)." >&2
     exit 1

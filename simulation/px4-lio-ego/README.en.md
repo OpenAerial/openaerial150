@@ -8,12 +8,13 @@ Use x86-64 Ubuntu 22.04, ROS 2 Humble, and Gazebo Harmonic, either on WSL 2 or n
 
 ```bash
 cd simulation/px4-lio-ego
-bash setup.sh
-bash run.sh --headless
-# or bash run.sh --gui
+bash run-wsl.sh     # WSL 2, headless by default
+bash run-native.sh  # Native Ubuntu, opens Gazebo by default
 ```
 
-The scripts keep build outputs and logs under `~/.cache/oa150-demo` on the Linux filesystem, even when the repository is on a Windows drive. Pass the absolute `OA150_PX4_DIR` to both scripts to reuse a clean PX4 v1.16.0 checkout. The GUI uses WSLg or the native desktop. If EGL rendering fails, try `LIBGL_ALWAYS_SOFTWARE=1 bash run.sh --headless`.
+Choose one launcher after installing the system prerequisites. It builds missing simulation binaries before running the demo. Use `bash run-wsl.sh --gui` with WSLg or `bash run-native.sh --headless` for an unattended run on native Ubuntu.
+
+Build outputs and logs live under `~/.cache/oa150-demo` on the Linux filesystem, even when the repository is on a Windows drive. Set `OA150_PX4_DIR` to the absolute path of a clean PX4 v1.16.0 checkout to reuse it. Run `bash setup.sh` to rebuild on demand.
 
 The runner exits nonzero when the mission fails. Check `result.json` in the printed run directory for the estimator fusion evidence, planner output, goal error, obstacle clearance, and landing result. Logs for each process are in the same directory.
 

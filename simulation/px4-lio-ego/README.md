@@ -10,7 +10,7 @@ Gazebo 点云 / IMU ──→ FAST-LIO2 ──→ EGO-Planner ──→ 位置�
 Gazebo 真值 ─────────────────────────→ 验收指标
 ```
 
-**平台**：x86-64 Ubuntu 22.04、ROS 2 Humble、Gazebo Harmonic。WSL 2 与双系统原生 Ubuntu 用同一套脚本。依赖和日志默认存放在 Linux 文件系统的 `~/.cache/oa150-demo`，源码可以留在 `/mnt/<盘符>/`。
+**平台**：x86-64 Ubuntu 22.04、ROS 2 Humble、Gazebo Harmonic。依赖和日志默认存放在 Linux 文件系统的 `~/.cache/oa150-demo`，源码可以留在 `/mnt/<盘符>/`。
 
 1. 安装 [ROS 2 Humble](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) 的 `ros-humble-ros-base`，按 [PX4 v1.16 Ubuntu 开发环境](https://docs.px4.io/v1.16/en/dev_setup/dev_env_linux_ubuntu) 安装 PX4 构建依赖和 **Gazebo Harmonic**，无需 ARM 工具链。再安装本例的依赖。
 
@@ -21,16 +21,17 @@ Gazebo 真值 ──────────────────────
      ros-humble-pcl-conversions ros-humble-rmw-cyclonedds-cpp ros-humble-tf2-ros
    ```
 
-2. 在仓库中构建并运行。WSL 默认推荐无界面模式。要看 Gazebo 窗口，WSL 使用 WSLg，原生 Ubuntu 使用桌面会话。
+2. 从仓库根目录进入仿真目录，按环境选择一个入口。安装完第 1 步的系统依赖后，入口会在缺少仿真程序时先构建，再启动演示。
 
    ```bash
    cd simulation/px4-lio-ego
-   bash setup.sh
-   bash run.sh --headless
-   # 或 bash run.sh --gui
+   bash run-wsl.sh     # WSL 2，默认无界面
+   bash run-native.sh  # 双系统 Ubuntu，默认打开 Gazebo
    ```
 
-   首次构建会下载依赖。如已有干净的 PX4 v1.16.0 检出，给两个命令都设置 `OA150_PX4_DIR=/绝对路径/PX4-Autopilot`。`OA150_BUILD_JOBS` 默认 2。GPU 渲染在 WSL 中异常时，可以尝试 `LIBGL_ALWAYS_SOFTWARE=1 bash run.sh --headless`。
+   WSLg 用户可用 `bash run-wsl.sh --gui`。原生 Ubuntu 使用桌面会话打开 Gazebo，也可用 `bash run-native.sh --headless` 跑无界面验证。
+
+   首次构建会下载依赖。设置 `OA150_PX4_DIR=/绝对路径/PX4-Autopilot` 可复用干净的 PX4 v1.16.0 检出。`OA150_BUILD_JOBS` 默认 2。单独执行 `bash setup.sh` 可以重新构建。
 
 终端会打印本次日志目录。以 `result.json` 的 `pass` 为准，失败时脚本返回非零。验收包含 PX4 的外部位置融合、EGO 样条及位置指令、Gazebo 真值到点误差小于 0.40 m、机体中心到障碍的最小距离大于 0.32 m，以及降落并上锁。进程异常退出时查看同目录的模块日志。该验证只使用固定场景。
 
