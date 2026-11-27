@@ -2,7 +2,9 @@
 
 [中文](architecture.md) | [English](architecture.en.md)
 
-PX4 + ROS 2 is the selected architecture. Exact versions and interfaces require integration validation.
+The platform pairs an autopilot with ROS 2 companion software. The autopilot handles low-level flight control, and the companion computer runs drivers, perception, and autonomy software. The project targets PX4 and ArduPilot integration. Each demo records its algorithms and firmware versions.
+
+The diagram shows the repository's system verification configuration with PX4.
 
 ```mermaid
 flowchart LR
@@ -18,6 +20,6 @@ flowchart LR
 
 The diagram shows functional relationships. Power rails, signal levels, wiring, and communication methods remain to be designed. Put the complete power tree and actual connections in [Wiring](../hardware/wiring/README.en.md).
 
-PX4 handles low-level flight control; ROS 2 on Orin NX handles drivers, perception, and future autonomy. Follow the [official PX4–ROS 2 guide](https://docs.px4.io/main/en/ros2/user_guide); fix transport, message versions, synchronization, and estimator inputs after validation.
+See the [official PX4–ROS 2 guide](https://docs.px4.io/main/en/ros2/user_guide) for the integration interface. Record the transport, message versions, synchronization, and estimator inputs with the validation results for each configuration.
 
-FAST-LIO deployment is planned. Its ROS 2 implementation, LiDAR driver version, timestamps, and coordinate conventions remain to be confirmed. See the [tutorial plan](../tutorials/fast-lio.en.md).
+The [indoor simulation](../simulation/px4-lio-ego/README.en.md) demonstrates FAST-LIO2 and EGO-Planner integration. See the [tutorial plan](../tutorials/fast-lio.en.md) for deployment on physical LiDAR hardware.

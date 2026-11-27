@@ -2,6 +2,6 @@
 
 [中文](README.md) | [English](README.en.md)
 
-产品选择 PX4，硬件为 MicoAir743v2。实际硬件修订、固件目标、版本、引导程序与参数集待确认；当前没有可烧录发布包。
+当前整机验证 Demo 选用 MicoAir743v2 并以 PX4 为示例。板级硬件修订、引导程序和参数集仍需实机验证。[仿真版本](../../simulation/px4-lio-ego/README.md)用于复现 SITL。
 
 后续记录上游来源、固定提交或版本、本地补丁、构建与烧录步骤、参数导出及验证。ROS 2 互通计划见[教程](../../tutorials/px4-ros2.md)。

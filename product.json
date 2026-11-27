@@ -5,6 +5,12 @@
   "organization": "OpenAerial",
   "status": "design-and-integration",
   "release_status": "not-released",
+  "configuration_scope": "system-validation-demo",
+  "mechanical_basis": {
+    "name": "怪象 35 (XI35 series)",
+    "manufacturer": "OddityRC",
+    "source_url": "https://oddityrc.com/pages/about-us"
+  },
   "architecture": {
     "flight_stack": "PX4",
     "companion_framework": "ROS 2",

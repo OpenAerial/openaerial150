@@ -2,7 +2,9 @@
 
 [中文](architecture.md) | [English](architecture.en.md)
 
-架构方向已确定为 PX4 + ROS 2，具体版本和接口实现尚待集成验证。
+平台由飞控和 ROS 2 机载软件组成。飞控负责底层飞行控制，机载端负责驱动、感知和自主飞行开发。平台面向 PX4 和 ArduPilot 适配，具体算法和固件版本按 Demo 记录。
+
+下图展示仓库中以 PX4 为飞控方案的整机验证配置。
 
 ```mermaid
 flowchart LR
@@ -18,6 +20,6 @@ flowchart LR
 
 图表示职责与功能关系；供电输出、电平、线序和通信方式仍需设计。完整电源树与实际连接进入[接线目录](../hardware/wiring/README.md)。
 
-PX4 承担底层飞行控制；Orin NX 上的 ROS 2 承担驱动、感知与后续自主能力。PX4–ROS 2 通信接口参考[官方指南](https://docs.px4.io/main/en/ros2/user_guide)，实际传输方式、消息版本、时间同步与估计输入方式在验证后固定。
+PX4–ROS 2 通信接口参考[官方指南](https://docs.px4.io/main/en/ros2/user_guide)。传输方式、消息版本、时间同步和估计输入方式应随对应配置的验证记录一起保存。
 
-FAST-LIO 是后续部署计划；ROS 2 适配实现、雷达驱动版本、时间戳与坐标约定均待确认。参见[教程规划](../tutorials/fast-lio.md)。
+[室内仿真](../simulation/px4-lio-ego/README.md)提供 FAST-LIO2 和 EGO-Planner 的集成示例。实际雷达部署见[教程规划](../tutorials/fast-lio.md)。
