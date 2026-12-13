@@ -1,7 +1,15 @@
-# 供电与接线
+# 供电与信号
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-当前尚无已核对的整机电源树或接线图。设计时记录输入电源、各供电轨、峰值与持续负载、连接器、电平、保险与接地，以及对应 BOM 和板卡修订。
+[分电板接口与极性](../power-distribution/README.md) · [逐脚网络](../power-distribution/drawings/OpenAerial150-PDB-pads.csv) · [原理图](../power-distribution/drawings/OpenAerial150-PDB-schematic.pdf)
 
-每条连接需明确模块、端口、引脚、信号、协议、线材与长度。记录 PX4 通信、ELRS 接入、雷达以太网和 D435i USB 的实际选择，完成后补充线束图与照片。
+| 接口 | 设计用途 |
+| --- | --- |
+| J1 / W03 | 受独立上游保护的 6S 航电分支。电调主电流另走动力支路 |
+| J3 / W10 | 15 V，计算支路目标 4 A，含 SSD、风扇和 USB 相机 |
+| J4 / W11 | 12 V，MID-360 支路目标 1.5 A |
+| J5 | 5 V 检修口，装机留空 |
+| 数据 | MID-360 走以太网，D435i 走 USB，均接机载电脑 |
+
+**J3 与 J4 接头相同，输出电压不同。** 线端防错与插拔余量待核对。图中省略外接插头。线长、线径、上游保护、飞控供电、数据针脚和应力释放均未定稿，本表仅说明接口分工。

@@ -8,4 +8,4 @@ First select the ROS 2 adaptation and exact branch/commit. Validate the Orin NX 
 
 Outline: version matrix → input data checks → build/run → launch configuration → calibration → fixed-data replay → mapping results and resource use → estimator integration with PX4.
 
-Provide separate configurations and results for Mid-360S and Mid-360L. D435i is an independent optional payload, not a requirement of this LiDAR–IMU odometry path.
+D435i is optional for lidar-inertial odometry.

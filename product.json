@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "id": "openaerial150",
-  "name": "openaerial150",
+  "name": "OpenAerial 150",
   "organization": "OpenAerial",
   "status": "design-and-integration",
   "release_status": "not-released",
-  "configuration_scope": "system-validation-demo",
+  "configuration_scope": "hardware-design-review",
   "mechanical_basis": {
     "name": "怪象 35 (XI35 series)",
     "manufacturer": "OddityRC",
@@ -31,28 +31,29 @@
       "id": "OA150-FRAME",
       "role": "airframe",
       "manufacturer": "OpenAerial",
-      "model": "openaerial150 airframe",
+      "model": "OpenAerial 150 airframe",
       "quantity": 1,
-      "quantity_status": "planned",
+      "quantity_status": "design",
       "source_type": "original-design",
-      "status": "design-files-pending",
+      "status": "design-files-available",
       "publication_scope": [
         "editable-cad",
         "assembly",
         "step",
         "engineering-drawings"
       ],
-      "source_url": null
+      "source_url": null,
+      "directory": "hardware/mechanical"
     },
     {
       "id": "OA150-PDB",
       "role": "power-distribution",
       "manufacturer": "OpenAerial",
-      "model": "openaerial150 power distribution board",
+      "model": "OpenAerial 150 power distribution board",
       "quantity": 1,
-      "quantity_status": "planned",
-      "source_type": "original-design",
-      "status": "design-files-pending",
+      "quantity_status": "design",
+      "source_type": "adapted-design",
+      "status": "design-files-available",
       "publication_scope": [
         "schematic-source",
         "pcb-source",
@@ -61,19 +62,20 @@
         "board-bom",
         "fabrication-files"
       ],
-      "source_url": null
+      "source_url": "https://github.com/OpenAerial/openaerial360/tree/a04ba897ba4be73e54a623d1a2da9821eb641270/electronics/Power",
+      "directory": "hardware/power-distribution"
     },
     {
       "id": "OA150-COMPUTE",
       "role": "companion-module",
       "manufacturer": "NVIDIA",
-      "model": "Jetson Orin NX",
+      "model": "Jetson Orin NX 16GB",
       "quantity": 1,
-      "quantity_status": "planned",
+      "quantity_status": "design",
       "source_type": "purchased",
       "sku": null,
       "revision": null,
-      "memory_gb": null,
+      "memory_gb": 16,
       "source_url": "https://developer.nvidia.com/embedded/jetson-orin",
       "status": "selected-not-validated"
     },
@@ -81,12 +83,12 @@
       "id": "OA150-CARRIER",
       "role": "companion-carrier",
       "manufacturer": "DAMIAO",
-      "model": "Orin NX carrier board",
+      "model": "DM-ORIN NX V2.1",
       "quantity": 1,
-      "quantity_status": "planned",
+      "quantity_status": "design",
       "source_type": "purchased",
       "sku": null,
-      "revision": null,
+      "revision": "V2.1",
       "source_url": "https://github.com/dmBots/orin-board",
       "status": "selected-not-validated"
     },
@@ -96,7 +98,7 @@
       "manufacturer": "MicoAir",
       "model": "MicoAir743v2",
       "quantity": 1,
-      "quantity_status": "planned",
+      "quantity_status": "design",
       "source_type": "purchased",
       "revision": null,
       "firmware_family": "PX4",
@@ -109,54 +111,28 @@
       "id": "OA150-ESC",
       "role": "esc",
       "manufacturer": "MicoAir",
-      "model": "60A ESC",
+      "model": "AM32 70A 4-in-1",
       "quantity": 1,
-      "quantity_status": "planned-module-count-not-channel-count",
+      "quantity_status": "design",
       "source_type": "purchased",
       "sku": null,
       "revision": null,
-      "firmware_family": null,
+      "firmware_family": "AM32",
       "source_url": "https://micoair.com/esc/",
       "status": "selected-not-validated"
     },
     {
       "id": "OA150-RC",
       "role": "receiver",
-      "manufacturer": null,
-      "model": "ELRS receiver",
+      "manufacturer": "MicoAir",
+      "model": "TRS air unit",
       "quantity": 1,
-      "quantity_status": "planned",
+      "quantity_status": "design",
       "source_type": "purchased",
       "sku": null,
       "frequency_band": null,
       "output_protocol": null,
-      "source_url": "https://www.expresslrs.org/",
-      "status": "selected-not-validated"
-    },
-    {
-      "id": "OA150-LIDAR-S",
-      "role": "lidar",
-      "manufacturer": "Livox",
-      "model": "Mid-360S",
-      "quantity": 1,
-      "quantity_status": "per-selected-configuration",
-      "source_type": "purchased",
-      "configuration": "mid360s",
-      "selection": "default",
-      "source_url": "https://www.livoxtech.com/mid-360s/specs",
-      "status": "selected-not-validated"
-    },
-    {
-      "id": "OA150-LIDAR-L",
-      "role": "lidar",
-      "manufacturer": "Livox",
-      "model": "Mid-360L",
-      "quantity": 1,
-      "quantity_status": "per-selected-configuration",
-      "source_type": "purchased",
-      "configuration": "mid360l",
-      "selection": "alternative",
-      "source_url": "https://www.livoxtech.com/mid-360l/specs",
+      "source_url": null,
       "status": "selected-not-validated"
     },
     {
@@ -165,23 +141,102 @@
       "manufacturer": "RealSense",
       "model": "D435i",
       "quantity": 1,
-      "quantity_status": "only-when-option-enabled",
+      "quantity_status": "design",
       "source_type": "purchased",
-      "selection": "optional",
       "source_url": "https://github.com/realsenseai/realsense-ros",
       "status": "selected-not-validated"
+    },
+    {
+      "id": "OA150-GUARD",
+      "role": "propeller-guard",
+      "manufacturer": "OddityRC",
+      "model": "XI35",
+      "quantity": 1,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
+    },
+    {
+      "id": "OA150-LIDAR",
+      "role": "lidar",
+      "manufacturer": "Livox",
+      "model": "MID-360",
+      "quantity": 1,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
+    },
+    {
+      "id": "OA150-FLOW",
+      "role": "optical-flow",
+      "manufacturer": "MicoAir",
+      "model": "MTF-01",
+      "quantity": 1,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
+    },
+    {
+      "id": "OA150-MOTOR",
+      "role": "motor",
+      "manufacturer": "T-Motor",
+      "model": "VELOX V2306 V3 1950KV",
+      "quantity": 4,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
+    },
+    {
+      "id": "OA150-PROP",
+      "role": "propeller",
+      "manufacturer": "Gemfan",
+      "model": "D90-5, two CW and two CCW",
+      "quantity": 4,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
+    },
+    {
+      "id": "OA150-BAT",
+      "role": "battery",
+      "manufacturer": "Gens ace",
+      "model": "G-TECH 6S1P 3300 mAh 45C XT60",
+      "quantity": 1,
+      "quantity_status": "design",
+      "source_type": "purchased",
+      "status": "selected-not-validated",
+      "source_url": null
     }
   ],
   "configuration": {
-    "default_lidar": "mid360s",
+    "default_lidar": "mid360",
     "lidar_choices": [
-      "mid360s",
-      "mid360l"
+      "mid360"
     ],
     "lidar_choice_rule": "exactly-one",
     "optional_mounts": [
       "d435i"
-    ]
+    ],
+    "wheelbase_mm": 152,
+    "propeller_diameter_mm": 90,
+    "battery_envelope_xyz_mm": [
+      44,
+      141,
+      41.6
+    ],
+    "mass_budget_g": 1664.791,
+    "estimated_cg_mm": [
+      0.524,
+      0,
+      23.204
+    ],
+    "bom": "hardware/bom/OpenAerial150.csv",
+    "simulation": "simulation/px4-lio-ego"
   },
   "planned_tutorials": [
     "jetson-setup",
@@ -191,20 +246,17 @@
     "d435i"
   ],
   "pending_selections": [
-    "frame dimensions and mass",
-    "motors and propellers",
-    "battery",
-    "storage",
-    "cooling",
-    "fasteners and cable harnesses",
-    "Orin NX SKU",
-    "DAMIAO carrier revision",
-    "MicoAir 60A ESC SKU and firmware",
-    "ELRS receiver model and frequency band"
+    "battery retention",
+    "wiring and protection",
+    "cooling and storage SKUs",
+    "insert specification",
+    "flight firmware and companion configuration"
   ],
   "validation": {
     "bench": "not-started",
-    "simulation": "not-started",
-    "flight": "not-started"
+    "simulation": "separate-x500-sitl-demo",
+    "flight": "not-started",
+    "mechanical": "cad-review",
+    "power_distribution": "design-review"
   }
 }

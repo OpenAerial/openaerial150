@@ -1,16 +1,16 @@
-# 外购模块与官方资料
+# 外购模块
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-| 模块 | 当前选择 | 官方资料 |
-| --- | --- | --- |
-| 机载计算 | Jetson Orin NX，内存与 SKU 待确认 | [NVIDIA](https://developer.nvidia.com/embedded/jetson-orin) |
-| 载板 | 达妙，型号与硬件版本待确认 | [达妙资料仓库](https://github.com/dmBots/orin-board) |
-| 飞控 | MicoAir743v2，PX4 固件目标与版本待固定 | [用户手册](https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual) |
-| 电调 | 微空 60A，具体料号与固件待确认 | [厂商电调目录](https://micoair.com/esc/) |
-| 接收机 | ELRS，具体型号、频段与接口待确认 | [ExpressLRS](https://www.expresslrs.org/) |
-| 默认雷达 | Mid-360S | [Livox](https://www.livoxtech.com/mid-360s/specs) |
-| 替代雷达 | Mid-360L | [Livox](https://www.livoxtech.com/mid-360l/specs) |
-| 可选相机 | D435i | [ROS 驱动](https://github.com/realsenseai/realsense-ros) |
+[整机配置](../../product.json)与[物料表](../bom/OpenAerial150.csv)记录设计选型。电池、雷达、电脑和相机已在装配中占位。替换型号前核对孔位、线束走向、散热空间和供电条件。
 
-以上为项目维护者选型与资料入口，原厂支持不代表整机已验证。选型范围以 [product.json](../../product.json) 为准。
+| 模块 | 复核项 |
+| --- | --- |
+| OddityRC XI35 | 保留原装一体桨保。核对七孔位置、实物代次和变形 |
+| T-Motor VELOX V2306 V3 1950KV、Gemfan D90-5 | M5 适配，正反各两只，桨型仅作外形参考 |
+| 格氏 ACE G-TECH 6S 3300 mAh 45C XT60 | 44 × 141 × 41.6 mm，质量按 485 g 计，出线另留空间 |
+| Jetson Orin NX 16GB、[达妙载板](https://github.com/dmBots/orin-board) | DM-ORIN NX V2.1，风冷和 2230 SSD 按预算计 |
+| MID-360、D435i | 雷达底面标高 49 mm。相机侧向紧固孔与有效螺纹深度需实测 |
+| MicoAir743v2、AM32 70A、TRS、MTF-01 | 核对飞塔接口、相线、天线与光流视场 |
+
+[设计参考](../../docs/reference-platform.md) · [供电与信号](../wiring/README.md)

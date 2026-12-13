@@ -6,5 +6,12 @@
 *.yaml text eol=lf
 *.py text eol=lf
 *.sh text eol=lf
-*.png -text
-*.pdf -text
+*.png binary
+*.pdf binary
+*.zip binary
+*.step -text -diff
+*.dxf -text -diff
+*.csv text eol=lf
+hardware/power-distribution/** -text
+*.epcb2 -diff
+*.esch2 -diff

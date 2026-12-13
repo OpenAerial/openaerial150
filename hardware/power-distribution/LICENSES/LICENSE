@@ -1,0 +1,19 @@
+OpenAerial 360
+Copyright 2026 OpenAerial contributors
+
+Hardware designs, including CAD, fabrication drawings, schematics, PCB
+designs, bills of materials and harness definitions, are licensed under
+CERN-OHL-S-2.0. See LICENSES/CERN-OHL-S-2.0.txt.
+Source location for this distribution
+https://github.com/OpenAerial/openaerial360
+
+Original documentation and product illustrations are licensed under
+CC BY 4.0. Credit OpenAerial contributors, identify the product,
+link to the source and licence, and indicate changes. See LICENSES/CC-BY-4.0.txt.
+
+Apache-2.0 applies to any separately supplied original software expressly
+marked as such. No software package is included in this hardware release.
+
+Third-party materials, component libraries, reference geometry and marks
+retain their respective terms. See electronics/LAYER-TEMPLATE-LICENSE.txt.
+The licences above apply only to rights held by the contributors.

@@ -1,0 +1,12 @@
+﻿Part,Material / description,Quantity,"Mass budget (g, total)",STEP,DXF
+RailR,尼龙,1,3.8052,../mechanical/source/parts/RailR.step,
+RailL,尼龙,1,3.8052,../mechanical/source/parts/RailL.step,
+CameraMount,尼龙,1,4.3803,../mechanical/source/parts/CameraMount.step,
+SkidA,弹性体,1,2.92298,../mechanical/source/parts/SkidA.step,
+SkidF,弹性体,1,2.89347,../mechanical/source/parts/SkidF.step,
+FlowPlate,CFRP 平板,1,3.59987,../mechanical/source/parts/FlowPlate.step,../mechanical/exports/profiles/FlowPlate.dxf
+MotorSeat,铝合金电机垫座 1 mm,4,3.47096,../mechanical/source/parts/MotorSeat.step,../mechanical/exports/profiles/MotorSeat.dxf
+MainPlate,CFRP 平板,1,71.20957,../mechanical/source/parts/MainPlate.step,../mechanical/exports/profiles/MainPlate.dxf
+LidarPlate,6061-T6 散热板,1,34.08016,../mechanical/source/parts/LidarPlate.step,../mechanical/exports/profiles/LidarPlate.dxf
+BatteryTop,CFRP 平板,1,11.62512,../mechanical/source/parts/BatteryTop.step,../mechanical/exports/profiles/BatteryTop.dxf
+PDBFrame,一体式 PA12 分电板支架，双横梁与四道斜筋,1,7.92457,../mechanical/source/parts/PDBFrame.step,

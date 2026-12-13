@@ -1,0 +1,22 @@
+{
+  "file": "OpenAerial150-PDB-board.step",
+  "units": "mm",
+  "sha256": "25b149a72e53c6f302b5fc3f96a13f84d4033254541bd1a36e9999505cfd48e6",
+  "solids": 1,
+  "valid": true,
+  "outline": [
+    0.0,
+    -42.0,
+    0.0,
+    60.0,
+    0.0,
+    1.6
+  ],
+  "openings": 103,
+  "npth": 4,
+  "plated_features": 99,
+  "including_slots": 2,
+  "including_vias": 85,
+  "volume_mm3": 3940.92514,
+  "scope": "Bare substrate only. No plating thickness, copper relief, solder mask, components or wire models."
+}

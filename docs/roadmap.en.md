@@ -1,13 +1,10 @@
 # Roadmap
 
-[中文](roadmap.md) | [English](roadmap.en.md)
+[中文](roadmap.md) · [English](roadmap.en.md)
 
-1. Fix mechanical layout, module revisions, propulsion, and battery selections.
-2. Publish editable structures, assemblies, drawings, and the system BOM.
-3. Develop the power board; publish schematics, PCB, board BOM, manufacturing files, and bench validation.
-4. Fix compatible Orin NX, DAMIAO carrier, JetPack, PX4, and ROS 2 versions.
-5. Integrate Mid-360S and Mid-360L separately, then publish FAST-LIO deployment and validation.
-6. Add optional D435i mounting, drivers, and calibration guidance.
-7. Release matching simulation, hardware validation, and reproducible packages.
+[Mechanical and board files](../hardware/README.en.md) are available for review. [Simulation](../simulation/README.en.md) has a separate record.
 
-Only repository and selection initialization is complete. Completion dates have not been committed.
+1. Measure the guard, camera threads, inserts and harness clearances. Design battery retention.
+2. Complete native PCB checks and test first-article electrical, thermal and protection behaviour.
+3. Pin software and validate MID-360 and D435i timing and calibration.
+4. Record mass, balance, vibration, thrust and endurance with hardware and test conditions.

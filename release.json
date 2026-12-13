@@ -20,6 +20,18 @@
     "fast_lio_source": null,
     "fast_lio_commit": null
   },
-  "artifacts": [],
-  "validation_reports": []
+  "artifacts": [
+    "assets/OpenAerial150.pdf",
+    "hardware/mechanical/exports/OpenAerial150.step",
+    "hardware/mechanical/exports/Airframe.step",
+    "hardware/mechanical/drawings/OpenAerial150.pdf",
+    "hardware/bom/OpenAerial150.csv",
+    "hardware/power-distribution/source/OpenAerial150-PDB.eprj3",
+    "hardware/power-distribution/drawings/OpenAerial150-PDB-schematic.pdf",
+    "hardware/power-distribution/fabrication/OpenAerial150-PDB-Gerber.zip"
+  ],
+  "validation_reports": [
+    "tests/README.md",
+    "hardware/power-distribution/checks/README.md"
+  ]
 }

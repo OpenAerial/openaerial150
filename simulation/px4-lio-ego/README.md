@@ -37,6 +37,6 @@ Gazebo 真值 ──────────────────────
 
 2026-11-26 在 WSL 2 / Ubuntu 22.04 / Gazebo Sim 8.13.0 连续两次无界面运行通过。[WSL 验收输出](wsl-result.json)记录了到点误差、最小距离和融合状态。原生 Ubuntu 是复现目标，尚未单独实跑。
 
-**与硬件的对应关系**：PX4 固定在 [v1.16.0](https://github.com/PX4/PX4-Autopilot/releases/tag/v1.16.0)，这是 [MicoAir743v2](https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual) 开始获得上游支持的版本，板级目标是 `micoair_h743-v2_default`。仿真使用 `px4_sitl` 和上游 X500 动力学；整机定型后再落入实测质量、惯量和动力。雷达代理借用项目默认 Mid-360S 的 360° 水平视场和约 59° 垂直视场，输出规则、同一帧时间的点云；真实扫描图案、逐点时间、噪声和装机外参仍需独立验证。机载端职责与 Orin NX 对齐，本例在 PC 运行。适用范围为 PX4 SITL。
+**与硬件的对应关系**：PX4 固定在 [v1.16.0](https://github.com/PX4/PX4-Autopilot/releases/tag/v1.16.0)，这是 [MicoAir743v2](https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual) 开始获得上游支持的版本，板级目标是 `micoair_h743-v2_default`。仿真使用 `px4_sitl` 和上游 X500 动力学；整机定型后再落入实测质量、惯量和动力。雷达代理借用Mid-360S 的 360° 水平视场和约 59° 垂直视场，输出规则、同一帧时间的点云；真实扫描图案、逐点时间、噪声和装机外参仍需独立验证。机载端职责与 Orin NX 对齐，本例在 PC 运行。适用范围为 PX4 SITL。
 
 源码版本见 [deps.sh](deps.sh)。FAST-LIO2 与 EGO-Planner 使用 [IMPACT 的 ROS 2 适配](https://github.com/Accelerate11/IMPACT/tree/c5e66303a6f951979b644718b897a2624ab62813/src)，分别保留其上游许可和来源说明。点云桥直接使用 Harmonic 的 Gazebo Transport，避免在 Humble 环境加载面向 Fortress 的桥接二进制。

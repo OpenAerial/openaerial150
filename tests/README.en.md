@@ -1,9 +1,20 @@
-# Validation records
+# Design checks
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-There are no product bench, simulation, or flight validation conclusions yet.
+| Item | Result and limits |
+| --- | --- |
+| [Custom geometry](../hardware/mechanical/source/README.en.md) | Eleven part types at 14 locations. Two-way Boolean differences against supplied STEP parts were zero |
+| [Public assembly](../hardware/mechanical/exports/README.en.md) | Frame readback gave 166 valid solids in 7 colours. Full model gave 233 instances and 289 valid solids in 33 colours. Both rebuild paths matched in bounds, locations, volume, area and colours |
+| [Profiles](../hardware/mechanical/exports/profiles/holes.csv) | Five DXFs contain 85 circular bores and windows in mm. The spacer's circular perimeter is excluded |
+| [PCB](../hardware/power-distribution/checks/README.en.md) | Both editors show 98 designators and 238 matching pins. Native DRC readiness returned notLoaded and needs interactive review |
+| [Indoor simulation](../simulation/px4-lio-ego/README.en.md) | WSL 2 closed-loop run with X500 dynamics and idealized lidar. Hardware thrust and endurance remain unverified |
 
-Record structural/load checks, power board supply and thermal tests, module communication, PX4–ROS 2, each LiDAR, FAST-LIO, optional D435i, and system operation. Identify hardware revisions, versions, configuration, input, acceptance criteria, actual results, and log provenance.
+## Detailed assembly review
 
-Directory and documentation link checks validate repository materials only, not hardware or flight capabilities.
+The following static checks used detailed components and a reference guard. Simplified envelopes in the public STEP cannot reproduce these local clearances.
+
+- Carrier to J5 and front battery post measured 1.953 and 1.000 mm respectively. A phase wire passes 0.484 mm from a carrier screw. Verify retention and abrasion.
+- Both D435i M3×5 screws overlap the reference bores by about 4.203 mm³ each. Verify thread and depth.
+- The 90 mm swept cylinder passes about 0.714 mm from the [reference guard](../docs/licensing.en.md). Eccentricity, runout, tolerances and dynamic deformation remain unaccounted for.
+- The battery is a space reservation. Restraint, connector and wiring clearance, protection, structural loads, vibration, temperature rise, thrust margin and flight tests remain open.

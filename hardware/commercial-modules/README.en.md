@@ -1,16 +1,16 @@
-# Purchased modules and official references
+# Purchased modules
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-| Module | Selection | Official reference |
-| --- | --- | --- |
-| Compute | Jetson Orin NX; memory and SKU pending | [NVIDIA](https://developer.nvidia.com/embedded/jetson-orin) |
-| Carrier | DAMIAO; exact model and revision pending | [Manufacturer repository](https://github.com/dmBots/orin-board) |
-| Flight controller | MicoAir743v2; PX4 target and version to be fixed | [Manual](https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual) |
-| ESC | MicoAir 60A; exact part and firmware pending | [Manufacturer catalog](https://micoair.com/esc/) |
-| Receiver | ELRS; model, band, and interface pending | [ExpressLRS](https://www.expresslrs.org/) |
-| Default LiDAR | Mid-360S | [Livox](https://www.livoxtech.com/mid-360s/specs) |
-| Alternative LiDAR | Mid-360L | [Livox](https://www.livoxtech.com/mid-360l/specs) |
-| Optional camera | D435i | [ROS driver](https://github.com/realsenseai/realsense-ros) |
+The [configuration](../../product.json) and [BOM](../bom/OpenAerial150.csv) describe the design. Check mounting, harness routing, cooling and power before substituting any module.
 
-These are maintainer selections and reference links. Manufacturer support does not establish system validation. [product.json](../../product.json) defines selection scope.
+| Module | Review points |
+| --- | --- |
+| OddityRC XI35 | Keep the original one-piece guard. Verify the seven mounting holes, physical variant and deflection |
+| T-Motor VELOX V2306 V3 1950KV and Gemfan D90-5 | M5 interface, two of each handedness. Blades are geometric references |
+| Gens ace G-TECH 6S 3300 mAh 45C XT60 | 44 × 141 × 41.6 mm, budgeted at 485 g. Allow extra space for leads |
+| Jetson Orin NX 16GB and [DAMIAO carrier](https://github.com/dmBots/orin-board) | DM-ORIN NX V2.1 with allowances for a fan and 2230 SSD |
+| MID-360 and D435i | Lidar base at Z = 49 mm. Verify camera thread engagement |
+| MicoAir743v2, AM32 70A, TRS and MTF-01 | Check stack connections, phase wires, antenna and optical flow field of view |
+
+[References](../../docs/reference-platform.en.md) · [Power and signals](../wiring/README.en.md)

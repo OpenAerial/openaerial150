@@ -1,11 +1,17 @@
-# Hardware
+# OpenAerial 150 hardware
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-- [Mechanical design](mechanical/README.en.md): complete original structures and assembly materials.
-- [Power distribution board](power-distribution/README.en.md): circuit and manufacturing materials.
-- [System BOM](bom/README.en.md): selected modules and outstanding parts.
-- [Purchased modules](commercial-modules/README.en.md): identification and manufacturer references.
-- [Power and wiring](wiring/README.en.md): power tree, interfaces, and harnesses.
+[Assembly CAD](mechanical/exports/OpenAerial150.step) · [Drawings](mechanical/drawings/OpenAerial150.pdf) · [Schematic](power-distribution/drawings/OpenAerial150-PDB-schematic.pdf) · [System BOM](bom/OpenAerial150.csv)
 
-This is selection and workspace initialization. Manufacturing and hardware validation materials are not available yet.
+Start with the [assembly sequence](../docs/assembly.en.md). Mechanical coordinates use the centre of the main plate's upper face as the origin, in mm, with X forward, Y left and Z up. The PCB has its own coordinate system.
+
+| Directory | Contents |
+| --- | --- |
+| [mechanical](mechanical/README.en.md) | Parametric parts, placements, STEP, DXF and drawings |
+| [power-distribution](power-distribution/README.en.md) | Four-layer avionics PCB source, schematic, bare board STEP, BOM and fabrication review data |
+| [bom](bom/README.en.md) | System mass budget, custom parts and fastener locations |
+| [commercial-modules](commercial-modules/README.en.md) | Modules and installation assumptions |
+| [wiring](wiring/README.en.md) | Power branches, connector map and harness limitations |
+
+See the [review notes](../tests/README.en.md) for CAD checks, simulation and pending tests.

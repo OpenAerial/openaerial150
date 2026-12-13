@@ -1,0 +1,24 @@
+{
+  "editor": "4.1.78",
+  "sch": {
+    "components": 98,
+    "ready": [
+      false,
+      "notLoaded",
+      "notLoaded"
+    ],
+    "matched_pins_before_and_after": 238,
+    "verbose_drc_results": []
+  },
+  "pcb": {
+    "components": 98,
+    "ready": [
+      false,
+      "notLoaded",
+      "notLoaded"
+    ],
+    "matched_pins_before_and_after": 238,
+    "verbose_drc_results": []
+  },
+  "headless_closed": true
+}

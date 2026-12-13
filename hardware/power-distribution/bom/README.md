@@ -1,7 +1,9 @@
-# 分电板元器件 BOM
+# 板级物料
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-当前尚无板级元器件清单。完成电路设计后从对应修订的工程导出位号、器件名称、值或规格、封装、数量、厂商料号、采购来源与已验证替代件。
+[逐位号 BOM](OpenAerial150-PDB-BOM.csv) 共 98 项，包括 76 个拟装器件、21 个测试点和不装的 C17。[按规格与封装汇总](OpenAerial150-PDB-parts.csv)仅统计拟装器件。[贴片坐标](../fabrication/OpenAerial150-PDB-SMT.csv)另列 72 个贴片件。J1、J3、J4、C4 为插件。
 
-本目录管理板上元器件；整机中的分电板模块、飞控和其他外购设备记录在[整机 BOM](../../bom/README.md)。
+候选型号和通用规格仍需核对完整订货号、耐压、温度降额、额定功率、极性及封装。R10、R20、R30 是 10 mΩ 测试分流器，属于装配件。
+
+[返回分电板](../README.md)

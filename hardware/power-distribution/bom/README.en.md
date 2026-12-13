@@ -1,7 +1,9 @@
-# Power board component BOM
+# Bill of materials
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-No component-level BOM is available yet. Export references, names, values or specifications, footprints, quantities, manufacturer part numbers, sources, and validated alternatives from the matching design revision.
+The [reference BOM](OpenAerial150-PDB-BOM.csv) covers 98 references. The [parts rollup](OpenAerial150-PDB-parts.csv) counts 76 proposed fitted components. Exclude 21 test points and C17 from placement. The [placement file](../fabrication/OpenAerial150-PDB-SMT.csv) lists 72 SMT parts. J1, J3, J4 and C4 are through-hole.
 
-This directory covers board components. The board as a system module, flight controller, and other devices belong in the [system BOM](../../bom/README.en.md).
+Confirm order codes, voltage and temperature derating, power, polarity and footprints before purchase. Fit the 10 mΩ measurement shunts R10, R20 and R30.
+
+[Back to the PDB](../README.en.md)

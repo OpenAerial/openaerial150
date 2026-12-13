@@ -1,0 +1,96 @@
+{
+  "components": 98,
+  "smt": 72,
+  "fitted": 76,
+  "places": {
+    "候选": 76,
+    "不贴": 1,
+    "测试点": 21
+  },
+  "model_links": 0,
+  "pins": 238,
+  "named_nets": 33,
+  "isolated_pins": 13,
+  "vias": 85,
+  "through_pads": 14,
+  "npth": [
+    [
+      3.0,
+      3.0,
+      2.3
+    ],
+    [
+      57.0,
+      3.0,
+      2.3
+    ],
+    [
+      57.0,
+      39.0,
+      2.3
+    ],
+    [
+      3.0,
+      39.0,
+      2.3
+    ]
+  ],
+  "slots_G85": 2,
+  "tracks": 347,
+  "connected_groups": 46,
+  "shorts": 0,
+  "splits": 0,
+  "orphan_copper": 0,
+  "min_different_net_clearance": {
+    "GTL": {
+      "gap_mm": 0.206734,
+      "nets": [
+        "GATE",
+        "RAW"
+      ]
+    },
+    "G1": {
+      "gap_mm": 0.220063,
+      "nets": [
+        "GND",
+        "3V3"
+      ]
+    },
+    "G2": {
+      "gap_mm": 0.220063,
+      "nets": [
+        "GND",
+        "3V3"
+      ]
+    },
+    "GBL": {
+      "gap_mm": 0.206586,
+      "nets": [
+        "5V",
+        "GND"
+      ]
+    }
+  },
+  "mask_web_mm": 0.162627,
+  "SHA256": "bbc19463b7dd67d7b681f98f933eac0baf7d111c4136adc2b84f6b37108e7587",
+  "files": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_BottomLayer.GBL",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_BottomSilkscreenLayer.GBO",
+    "Gerber_TopSolderMaskLayer.GTS",
+    "Gerber_BottomSolderMaskLayer.GBS",
+    "Gerber_TopPasteMaskLayer.GTP",
+    "Gerber_BottomPasteMaskLayer.GBP",
+    "Gerber_TopAssemblyLayer.GTA",
+    "Gerber_BottomAssemblyLayer.GBA",
+    "Gerber_BoardOutlineLayer.GKO",
+    "Gerber_InnerLayer1.G1",
+    "Gerber_InnerLayer2.G2",
+    "Gerber_DrillDrawingLayer.GDD",
+    "Drill_PTH_Through.DRL",
+    "Drill_NPTH_Through.DRL",
+    "Drill_PTH_Through_Via.DRL",
+    "FlyingProbeTesting.json"
+  ]
+}

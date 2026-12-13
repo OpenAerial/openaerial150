@@ -1,0 +1,4 @@
+{"type":"DOCHEAD"}||{"docType":"SCH","uuid":"295da24f8629fa2d","client":"831fa86ecd836802","updateTime":1797108257740,"version":"1797108257740","editVersion":"4.1.78.34f5b8d9","user":{}}|
+{"type":"META","ticket":1,"id":"META"}||{"title":"OpenAerial150-PDB","source":"","board":"583c676ba899855a","zIndex":null}|
+{"type":"RULE","ticket":2,"id":"[\"RULE\",\"TRACK\",\"copperThickness1oz\"]"}||{"ruleState":"NORMAL","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroDef":0.254,"stroMax":2.54,"stroMin":0.127}]}}}|
+{"type":"RULE","ticket":3,"id":"[\"RULE\",\"TRACK\",\"copperThickness2oz\"]"}||{"ruleState":"DEFAULT","ruleContext":{"unit":"mm","track":{"isOpen":true,"content":[{"layerId":1,"stroDef":0.254,"stroMax":2.54,"stroMin":0.203}]}}}|

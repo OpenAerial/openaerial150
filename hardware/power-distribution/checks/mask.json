@@ -1,0 +1,622 @@
+{
+  "package": "OpenAerial150-PDB-Gerber.zip",
+  "sha256": "bbc19463b7dd67d7b681f98f933eac0baf7d111c4136adc2b84f6b37108e7587",
+  "via_count": 85,
+  "pth_count_excluding_vias": 14,
+  "NPTH_count": 4,
+  "through_already_includes_all_vias": true,
+  "top": {
+    "copper_pad": {
+      "count": 133,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "U1_1",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              12.3
+            ]
+          },
+          "b": {
+            "pin": "U1_2",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              11.8
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U1_1",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              12.3
+            ]
+          },
+          "b": {
+            "pin": "U1_2",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              11.8
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "U1_5",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              10.3
+            ]
+          },
+          "b": {
+            "pin": "U1_6",
+            "net": "BST15",
+            "xy": [
+              24.075,
+              9.8
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": []
+    },
+    "solder_mask": {
+      "count": 133,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "C16_2",
+            "net": "GND",
+            "xy": [
+              25.33,
+              6.38
+            ]
+          },
+          "b": {
+            "pin": "R11_1",
+            "net": "FB15",
+            "xy": [
+              24.2,
+              5.4
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.162627,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "C16_2",
+            "net": "GND",
+            "xy": [
+              25.33,
+              6.38
+            ]
+          },
+          "b": {
+            "pin": "R11_1",
+            "net": "FB15",
+            "xy": [
+              24.2,
+              5.4
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.162627,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U1_1",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              12.3
+            ]
+          },
+          "b": {
+            "pin": "U1_2",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              11.8
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.17,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": []
+    },
+    "mask_missing": [],
+    "mask_extra": [],
+    "mask_opening_intrusions": [],
+    "zero_or_negative_expansion": [
+      {
+        "pin": "U1_31",
+        "net": "GND",
+        "xy": [
+          22.25,
+          9.8
+        ]
+      },
+      {
+        "pin": "C17_1",
+        "net": "FB15",
+        "xy": [
+          25.8,
+          5.0
+        ]
+      },
+      {
+        "pin": "C17_2",
+        "net": "REG15",
+        "xy": [
+          25.8,
+          3.4
+        ]
+      }
+    ],
+    "mask_unidentified": [],
+    "mask_drill": {
+      "overlap_or_touch": [],
+      "nearest_excluding_open_drills": {
+        "gap": 0.312163,
+        "count": 6,
+        "left": [
+          15.8,
+          6.35
+        ],
+        "right": [
+          15.0,
+          5.55
+        ],
+        "left_pad": "R15_1",
+        "right_pad": null
+      },
+      "close_external_pairs": []
+    },
+    "silk": {
+      "strokes": 449,
+      "min_mask_gap": {
+        "gap": 0.812714,
+        "count": 1,
+        "left": [
+          52.09145,
+          35.97265
+        ],
+        "right": [
+          52.0,
+          33.9
+        ],
+        "left_pad": null,
+        "right_pad": "J4_MP2"
+      },
+      "min_via_gap": {
+        "gap": 1.599269,
+        "count": 1,
+        "left": [
+          36.44781,
+          23.79856
+        ],
+        "right": [
+          37.5,
+          22.1
+        ],
+        "left_pad": null,
+        "right_pad": null
+      },
+      "min_drill_gap": {
+        "gap": 1.26346,
+        "count": 1,
+        "left": [
+          52.09145,
+          35.97265
+        ],
+        "right": [
+          52.0,
+          33.9
+        ],
+        "left_pad": null,
+        "right_pad": null
+      },
+      "overlaps_mask": [],
+      "overlaps_via": [],
+      "min_aperture_mm": 0.13
+    },
+    "paste": {
+      "count": 112,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "U1_1",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              12.3
+            ]
+          },
+          "b": {
+            "pin": "U1_2",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              11.8
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U1_1",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              12.3
+            ]
+          },
+          "b": {
+            "pin": "U1_2",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              11.8
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "U1_5",
+            "net": "SW15",
+            "xy": [
+              24.075,
+              10.3
+            ]
+          },
+          "b": {
+            "pin": "U1_6",
+            "net": "BST15",
+            "xy": [
+              24.075,
+              9.8
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.25,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": [],
+      "paste_flashes": 104,
+      "polygon_windows": 8,
+      "paste_unidentified": [],
+      "uncovered_smd": [
+        {
+          "pin": "C17_1",
+          "net": "FB15",
+          "xy": [
+            25.8,
+            5.0
+          ]
+        },
+        {
+          "pin": "C17_2",
+          "net": "REG15",
+          "xy": [
+            25.8,
+            3.4
+          ]
+        }
+      ],
+      "paste_exceeds_mask_union": [],
+      "paste_exceeds_copper_union": [],
+      "via_review": {
+        "overlap_or_touch": [],
+        "nearest_excluding_open_drills": {
+          "gap": 0.362957,
+          "count": 6,
+          "left": [
+            15.8,
+            6.35
+          ],
+          "right": [
+            15.0,
+            5.55
+          ],
+          "left_pad": "R15_1",
+          "right_pad": null
+        },
+        "close_external_pairs": []
+      },
+      "paste_area_on_drilled_pad": []
+    }
+  },
+  "bottom": {
+    "copper_pad": {
+      "count": 127,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.2,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.2,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "U2_5",
+            "net": "FB12",
+            "xy": [
+              39.005,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.348174,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": []
+    },
+    "solder_mask": {
+      "count": 127,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.12,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.12,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "U4_1",
+            "net": "5V",
+            "xy": [
+              11.35,
+              8.7
+            ]
+          },
+          "b": {
+            "pin": "U4_2",
+            "net": "GND",
+            "xy": [
+              10.4,
+              8.7
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.2484,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": []
+    },
+    "mask_missing": [],
+    "mask_extra": [],
+    "mask_opening_intrusions": [],
+    "zero_or_negative_expansion": [],
+    "mask_unidentified": [],
+    "mask_drill": {
+      "overlap_or_touch": [],
+      "nearest_excluding_open_drills": {
+        "gap": 0.309102,
+        "count": 1,
+        "left": [
+          21.65,
+          36.05
+        ],
+        "right": [
+          23.1,
+          37.15
+        ],
+        "left_pad": "C38_2",
+        "right_pad": null
+      },
+      "close_external_pairs": []
+    },
+    "silk": {
+      "strokes": 0,
+      "min_aperture_mm": 0.254
+    },
+    "paste": {
+      "count": 96,
+      "min_gap_by_pair": {
+        "all": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.2,
+          "overlap_mm2": 0.0
+        },
+        "same_net": {
+          "a": {
+            "pin": "U2_6",
+            "net": "VCC12",
+            "xy": [
+              37.735,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "same_net",
+          "gap": 0.2,
+          "overlap_mm2": 0.0
+        },
+        "different_net": {
+          "a": {
+            "pin": "U2_5",
+            "net": "FB12",
+            "xy": [
+              39.005,
+              16.3
+            ]
+          },
+          "b": {
+            "pin": "C25_1",
+            "net": "VCC12",
+            "xy": [
+              37.97,
+              17.7
+            ]
+          },
+          "relation": "different_net",
+          "gap": 0.348174,
+          "overlap_mm2": 0.0
+        }
+      },
+      "overlaps_or_touches": [],
+      "positive_gaps_below_threshold": [],
+      "paste_flashes": 96,
+      "polygon_windows": 0,
+      "paste_unidentified": [],
+      "uncovered_smd": [],
+      "paste_exceeds_mask_union": [],
+      "paste_exceeds_copper_union": [],
+      "via_review": {
+        "overlap_or_touch": [],
+        "nearest_excluding_open_drills": {
+          "gap": 0.359902,
+          "count": 1,
+          "left": [
+            21.65,
+            36.05
+          ],
+          "right": [
+            23.1,
+            37.15
+          ],
+          "left_pad": "C38_2",
+          "right_pad": null
+        },
+        "close_external_pairs": []
+      },
+      "paste_area_on_drilled_pad": []
+    }
+  }
+}

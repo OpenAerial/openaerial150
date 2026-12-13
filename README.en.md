@@ -1,45 +1,41 @@
-# openaerial150
+# OpenAerial 150
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-**An open-source UAV research and development platform based on the OddityRC XI35 airframe.**
+**A 152 mm quadrotor platform for perception research**
 
-openaerial150 uses the XI35 airframe as the mechanical basis for hardware integration, autopilot integration, and algorithm testing. The project will share mechanical adaptations, its own power distribution board, BOMs, assembly guides, and test records so developers can build the aircraft, swap modules, and reproduce experiments.
+![OpenAerial 150 CAD rendering](assets/hero.png)
 
-The repository documents a **reference build** for system integration and performance demonstrations. Developers can choose their algorithms and firmware versions. Each demo records its tested versions, parameters, and results for reproduction.
+[Assembly STEP](hardware/mechanical/exports/OpenAerial150.step) · [Mechanical drawings](hardware/mechanical/drawings/OpenAerial150.pdf) · [PCB project](hardware/power-distribution/source/README.en.md) · [Schematic](hardware/power-distribution/drawings/OpenAerial150-PDB-schematic.pdf) · [System BOM](hardware/bom/OpenAerial150.csv) · [Product sheet](assets/OpenAerial150.pdf)
 
-**Stage: design and integration.** The [indoor simulation demo](simulation/px4-lio-ego/README.en.md) has passed closed-loop validation on WSL 2. Mechanical CAD, power board sources, complete manufacturing BOMs, and physical aircraft performance records are pending.
+The roof-mounted MID-360 captures the surrounding point cloud. A front-facing D435i provides depth images. The Orin NX sits crosswise below the lidar, with an upright avionics board between the computer and the battery. The ESC, flight controller and optical flow sensor sit under the carbon deck.
 
-![OpenAerial](assets/openaerial-logo.png)
-
-## Reference demo configuration
-
-| Module | Selection |
+| Subsystem | Design configuration |
 | --- | --- |
-| Companion computer | NVIDIA Jetson Orin NX + DAMIAO carrier; exact SKU and carrier revision pending |
-| Flight controller | MicoAir H743 V2 / MicoAir743v2, with PX4 in the current demo |
-| ESC | MicoAir 60A; exact part number and firmware pending |
-| Receiver | ELRS; exact model and frequency band pending |
-| Default LiDAR | Livox Mid-360S |
-| Alternative LiDAR | Livox Mid-360L; choose one of the two LiDARs |
-| Optional payload | RealSense D435i |
-| Companion software | ROS 2, with algorithms and versions recorded per demo |
+| Frame | OddityRC XI35 propeller guard, 3 mm carbon deck, one-piece PA12 board carrier |
+| Propulsion | Four T-Motor VELOX V2306 V3 1950KV motors and Gemfan D90-5 five-blade props |
+| Battery | Gens ace G-TECH 6S 3300 mAh 45C, transverse rear bay with 48 × 145 × 44 mm reserved |
+| Computing and sensing | Jetson Orin NX 16GB, DAMIAO V2.1 carrier, Livox MID-360, RealSense D435i and MicoAir MTF-01 |
+| Control | MicoAir743v2, MicoAir AM32 70A 4-in-1 ESC and TRS air unit |
+| Avionics | 60 × 42 mm four-layer PCB with a 15 V compute rail and a 12 V lidar rail |
+| Estimated mass | 1.665 kg including a 485 g pack and 120 g for wiring and accessories, pending weighing |
 
-See [product.json](product.json) for the machine-readable demo configuration and the [system BOM](hardware/bom/README.en.md) for scope. Use the test records for the corresponding build to assess compatibility and performance.
+**Design review only.** Parametric parts, assembly coordinates, editable board files and fabrication references are available. The battery bay reserves space only. Retention, thrust margin, temperature rise and endurance still require testing. See the [review notes](tests/README.en.md) and [board limitations](hardware/power-distribution/README.en.md).
 
-## Materials to be shared
+## From drawings to assembly
 
-- [Mechanical design](hardware/mechanical/README.en.md): editable adaptation parts and assemblies, STEP, drawings, and assembly guidance.
-- [Original power distribution board](hardware/power-distribution/README.en.md): schematics, PCB sources, required libraries, detailed drawings, board BOM, and manufacturing outputs.
-- [Hardware integration](hardware/commercial-modules/README.en.md): computer, flight controller, ESC, receiver, and sensor identification and wiring.
-- [PX4 integration example](firmware/px4/README.en.md) and [ROS 2 software](software/ros2/README.en.md): parameters, interfaces, and launch instructions.
-- [Tutorials](tutorials/README.en.md): Jetson setup, PX4–ROS 2, LiDAR drivers, FAST-LIO, and optional D435i integration.
-- [Simulation](simulation/README.en.md) and [validation](tests/README.en.md): reproducible missions, test methods, and results.
+| Task | Resources |
+| --- | --- |
+| Edit geometry | [Rebuild instructions](hardware/mechanical/source/README.en.md) · [Frame STEP](hardware/mechanical/exports/Airframe.step) · [DXF profiles](hardware/mechanical/exports/profiles/) · [Hole table](hardware/mechanical/exports/profiles/holes.csv) |
+| Review the layout | [Structure](hardware/mechanical/README.en.md) · [Assembly order](docs/assembly.en.md) · [Custom parts](hardware/bom/Fabrication.csv) · [Modules](hardware/commercial-modules/README.en.md) |
+| Inspect power | [Board](hardware/power-distribution/README.en.md) · [BOM](hardware/power-distribution/bom/README.en.md) · [Gerbers and placement](hardware/power-distribution/fabrication/README.en.md) · [Connections](hardware/wiring/README.en.md) |
 
-## Design reference and navigation
+## Simulation and development
 
-The aircraft is mechanically based on the XI35. See [Design reference](docs/reference-platform.en.md) for the frame source, scope of the adaptations, and prior product research.
+The [indoor demo](simulation/px4-lio-ego/README.en.md) runs PX4, FAST-LIO2 and EGO-Planner in a closed loop tested on WSL 2. The demo uses X500 dynamics and an idealized lidar. See [product.json](product.json) for the hardware configuration.
 
-[Architecture](docs/architecture.en.md) · [Assembly plan](docs/assembly.en.md) · [Roadmap](docs/roadmap.en.md) · [Contributing](CONTRIBUTING.en.md) · [Licensing and provenance](docs/licensing.en.md)
+[Architecture](docs/architecture.en.md) · [PX4](firmware/px4/README.en.md) · [ROS 2](software/ros2/README.en.md) · [Tutorials](tutorials/README.en.md) · [Roadmap](docs/roadmap.en.md) · [Contributing](CONTRIBUTING.en.md)
 
-Release packages will identify the corresponding design revision, demo configuration, and validation records.
+[Poster](assets/Poster.png) · [Banner](assets/Banner.png) · [Design references](docs/reference-platform.en.md) · [Licensing and credits](docs/licensing.en.md)
+
+The illustrated guard adapts work by irabud / FUNSKII under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The STEP uses an independently drawn mounting envelope.

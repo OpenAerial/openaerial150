@@ -1,11 +1,12 @@
 # Changelog
 
-[中文](CHANGELOG.md) | [English](CHANGELOG.en.md)
+[中文](CHANGELOG.md) · [English](CHANGELOG.en.md)
 
-## Unreleased
+## Hardware design publication
+- Added the 152 mm frame, transverse battery space, one-piece board carrier and assembly placements.
+- Published parametric sources, STEP, DXF, drawings, mass budget and fastener list.
+- Added the 60 × 42 mm avionics board project, BOM, drawings, fabrication review data and checks.
+- Updated bilingual documentation and product sheet. Distinguished the hardware configuration from the simulation model.
 
-- Establish the dedicated openaerial150 repository and bilingual documentation.
-- Record Orin NX, DAMIAO carrier, MicoAir743v2, MicoAir 60A ESC, and ELRS receiver selections.
-- Define default Mid-360S, alternative Mid-360L, and optional D435i.
-- Establish mechanical and power board source, manufacturing, BOM, and tutorial workspaces.
-- Plan the PX4 + ROS 2 architecture and a future FAST-LIO deployment tutorial.
+## Project setup
+Established the hardware, firmware, software and tutorial directories and indoor simulation entry points for WSL 2 and Ubuntu.
