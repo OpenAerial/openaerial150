@@ -1,15 +1,17 @@
-# Deployment tutorials
+# Flight controller integration and indoor navigation
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) · [English](README.en.md)
 
-All entries below are plans and outlines. No tutorial has completed reproducibility validation.
+**Reproduce indoor navigation.** Follow the [simulation guide](../simulation/px4-lio-ego/README.en.md) to install dependencies and choose the WSL 2 or native Ubuntu launcher. PX4, ROS 2, FAST-LIO2 and EGO-Planner handle takeoff, obstacle avoidance and landing in a fixed scene. [Both recorded runs](../simulation/px4-lio-ego/wsl-result.json) passed on WSL 2 with X500 dynamics and an idealized lidar.
 
-| Tutorial | Scope | Status |
-| --- | --- | --- |
-| [Companion setup](jetson-setup.en.md) | Orin NX, DAMIAO carrier, OS, and environment | Planned |
-| [PX4 + ROS 2](px4-ros2.en.md) | Firmware, messages, and communication validation | Planned |
-| [LiDAR](lidar.en.md) | MID-360 drivers, timing, and data checks | Planned |
-| [FAST-LIO](fast-lio.en.md) | ROS 2 adaptation, mapping, calibration, and reproduction | Planned |
-| [D435i](d435i.en.md) | Optional mounting, driver, and calibration | Planned |
+**Prepare for hardware integration.** The pages below cover design interfaces, references and outstanding checks. The project has yet to validate a hardware configuration on the bench.
 
-Published tutorials will fix hardware revisions, dependencies, input data, commands, expected outputs, and validation records.
+| Task | Start here |
+| --- | --- |
+| Identify the companion environment | [Orin NX 16GB and DAMIAO V2.1 carrier](jetson-setup.en.md) |
+| Check flight controller communication and external position fusion | [PX4 and ROS 2](px4-ros2.en.md) |
+| Check point cloud and IMU timing | [MID-360](lidar.en.md) |
+| Inspect odometry and planner inputs | [FAST-LIO2](fast-lio.en.md) |
+| Check forward depth and camera frames | [D435i](d435i.en.md) |
+
+The [ROS 2 interface guide](../software/ros2/README.en.md) lists simulation topics and logs. The current demo uses PX4 only. ArduPilot integration is planned.

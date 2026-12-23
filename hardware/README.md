@@ -4,7 +4,7 @@
 
 [整机 CAD](mechanical/exports/OpenAerial150.step) · [结构图册](mechanical/drawings/OpenAerial150.pdf) · [分电板原理图](power-distribution/drawings/OpenAerial150-PDB-schematic.pdf) · [整机清单](bom/OpenAerial150.csv)
 
-按[装配顺序](../docs/assembly.md)查看结构层次。机械坐标以主碳板上表面中心为原点，X 向前、Y 向左、Z 向上，单位为 mm。PCB 采用独立板坐标。
+按[装配顺序](../docs/assembly.md)查看结构层次。机体坐标以四根电机轴线的投影中心为 XY 原点，主碳板上表面为 Z = 0。X 向前、Y 向左、Z 向上，单位为 mm。PCB 采用独立板坐标。
 
 | 目录 | 内容 |
 | --- | --- |

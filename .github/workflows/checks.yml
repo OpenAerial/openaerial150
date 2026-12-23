@@ -1,0 +1,29 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Verify BOM, assembly data and PCB checksums
+        run: python3 tests/check_hardware.py
+      - name: Check local documentation links and manifests
+        run: python3 tests/check_links.py
+      - name: Check simulation scripts without launching SITL
+        working-directory: simulation/px4-lio-ego
+        run: |
+          for script in *.sh; do bash -n "$script"; done
+          bash run-wsl.sh --help
+          bash run-native.sh --help
+          python3 -m py_compile scene.py mission.py

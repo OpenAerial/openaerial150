@@ -12,7 +12,9 @@
     "source_url": "https://oddityrc.com/pages/about-us"
   },
   "architecture": {
-    "flight_stack": "PX4",
+    "flight_stack": null,
+    "integration_targets": ["PX4", "ArduPilot"],
+    "simulation_flight_stack": "PX4",
     "companion_framework": "ROS 2",
     "px4_version": null,
     "ros_distribution": null,
@@ -101,7 +103,7 @@
       "quantity_status": "design",
       "source_type": "purchased",
       "revision": null,
-      "firmware_family": "PX4",
+      "firmware_family": null,
       "firmware_version": null,
       "firmware_target": null,
       "source_url": "https://micoair.com/en/docs/flight-controller/micoair743/micoair743v2-flight-controller-manual",
@@ -118,7 +120,7 @@
       "sku": null,
       "revision": null,
       "firmware_family": "AM32",
-      "source_url": "https://micoair.com/esc/",
+      "source_url": "https://micoair.com/zh/docs/esc/70a-am32-esc",
       "status": "selected-not-validated"
     },
     {
@@ -132,7 +134,7 @@
       "sku": null,
       "frequency_band": null,
       "output_protocol": null,
-      "source_url": null,
+      "source_url": "https://micoair.com/zh/docs/telemetry/trs/trs",
       "status": "selected-not-validated"
     },
     {
@@ -166,7 +168,7 @@
       "quantity_status": "design",
       "source_type": "purchased",
       "status": "selected-not-validated",
-      "source_url": null
+      "source_url": "https://www.livoxtech.com/cn/mid-360/downloads"
     },
     {
       "id": "OA150-FLOW",
@@ -177,7 +179,7 @@
       "quantity_status": "design",
       "source_type": "purchased",
       "status": "selected-not-validated",
-      "source_url": null
+      "source_url": "https://micoair.com/zh/docs/sensors/sensors/mtf-01-sensors"
     },
     {
       "id": "OA150-MOTOR",
@@ -219,9 +221,8 @@
       "mid360"
     ],
     "lidar_choice_rule": "exactly-one",
-    "optional_mounts": [
-      "d435i"
-    ],
+    "included_mounts": ["d435i"],
+    "optional_mounts": [],
     "wheelbase_mm": 152,
     "propeller_diameter_mm": 90,
     "battery_envelope_xyz_mm": [
@@ -229,6 +230,7 @@
       141,
       41.6
     ],
+    "battery_bay_xyz_mm": [48, 145, 44],
     "mass_budget_g": 1664.791,
     "estimated_cg_mm": [
       0.524,

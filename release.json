@@ -22,16 +22,21 @@
   },
   "artifacts": [
     "assets/OpenAerial150.pdf",
+    "assets/OpenAerial150-SOLIDWORKS.mp4",
     "hardware/mechanical/exports/OpenAerial150.step",
     "hardware/mechanical/exports/Airframe.step",
     "hardware/mechanical/drawings/OpenAerial150.pdf",
     "hardware/bom/OpenAerial150.csv",
+    "hardware/bom/Fabrication.csv",
+    "hardware/bom/Fasteners.csv",
+    "hardware/mechanical/exports/profiles/holes.csv",
     "hardware/power-distribution/source/OpenAerial150-PDB.eprj3",
     "hardware/power-distribution/drawings/OpenAerial150-PDB-schematic.pdf",
     "hardware/power-distribution/fabrication/OpenAerial150-PDB-Gerber.zip"
   ],
   "validation_reports": [
     "tests/README.md",
+    "simulation/px4-lio-ego/wsl-result.json",
     "hardware/power-distribution/checks/README.md"
   ]
 }

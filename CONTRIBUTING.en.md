@@ -1,12 +1,22 @@
-# Contributing
+# Contribute to OpenAerial 150
 
-[中文](CONTRIBUTING.md) | [English](CONTRIBUTING.en.md)
+[中文](CONTRIBUTING.md) · English · [Report a problem or share a build](https://github.com/OpenAerial/openaerial150/issues)
 
-Contributions are welcome across mechanical design, the power board, hardware adaptation, software, tutorials, and validation.
+**For hardware reports**, include board revisions, part numbers, drawing or reference designators, assembly photos with scale, and expected and measured dimensions. The [design checks](tests/README.en.md) list interfaces and clearances that still need measurement.
 
-- [product.json](product.json) owns component selections. Update Chinese and English documentation when changing them.
-- Mechanical submissions include editable sources, references, tool versions, and matching exports. Power board submissions include schematics, PCB, libraries, board BOM, and manufacturing outputs.
-- Record exact firmware and dependency versions, hardware revisions, configurations, results, and unverified aspects.
-- Select one LiDAR per configuration; document D435i as an optional payload with its own applicability.
-- Record provenance, attribution, and licensing as described in [Licensing](docs/licensing.en.md).
-- Use repository issues for problems and improvements, including hardware, versions, and reproduction steps.
+**For simulation reports**, include the commit, WSL 2 or native Ubuntu environment, launch command, `result.json` and relevant [module logs](software/ros2/README.en.md). Note changes to the scene, parameters or dependencies. Remove credentials and unrelated local paths before uploading.
+
+## Submit a change
+
+- Keep [product.json](product.json), the [system BOM](hardware/bom/README.en.md) and both language versions in sync. Record changes to sensor mounting, power and calibration.
+- Include editable sources, placements and matching exports for mechanical changes. For PCB changes update project references, schematic, board BOM, fabrication references and review records. Distinguish calculations, simulation and physical measurements.
+- Document third-party sources, modifications and [licences](docs/licensing.en.md). Exclude restricted vendor models and local dependency caches.
+
+Run these checks at the repository root with Python 3.9 or newer. No CAD or EDA installation is required.
+
+```bash
+python3 tests/check_hardware.py
+python3 tests/check_links.py
+```
+
+[Automated checks](.github/workflows/checks.yml) also cover script syntax and both simulator entry points. Include [closed-loop results](simulation/README.en.md) for changes to simulation behaviour.

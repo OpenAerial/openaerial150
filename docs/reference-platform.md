@@ -1,9 +1,14 @@
-# 设计参考
+# OpenAerial 150 的设计来源
 
-[中文](reference-platform.md) | [English](reference-platform.en.md)
+[中文](reference-platform.md) · [English](reference-platform.en.md) · [返回首页](../README.md)
 
-整机以怪象 35（OddityRC XI35 系列）机架为机械基础，围绕机载计算、传感器和供电需求做集成改装。参见 [OddityRC 的机架系列介绍](https://oddityrc.com/pages/about-us)。
+[OpenAerial](https://github.com/OpenAerial) 将 150 用于小型四旋翼飞控集成与室内导航研究。以下资料说明设计中保留了哪些实物、参考了哪些方案，以及可以从哪里继续修改。
 
-云纵科技 Sunray-150 是早期调研中用于比较科研无人机定位和模块化布局的参考产品。整机的尺寸、重量、载荷、续航与其他指标以实际集成配置的测试记录为准。
+| 来源 | 在 150 上的用途 |
+| --- | --- |
+| [怪象 35 / OddityRC XI35 系列](https://oddityrc.com/pages/about-us) | 保留原装一体桨保，按 152 mm 对角轴距设计新的主碳板、传感器支架和电池舱。装配前核对桨保代次和七处孔位 |
+| [云纵科技 Sunray-150](https://www.yundrone.cn/products/Sunray150) | 早期参考其小型科研无人机的模块布局。150 的零件与尺寸以[结构图册](../hardware/mechanical/drawings/README.md)和[整机 BOM](../hardware/bom/README.md)为准 |
+| [OpenAerial 360 电源设计](https://github.com/OpenAerial/openaerial360/tree/a04ba897ba4be73e54a623d1a2da9821eb641270/electronics/Power) | 调整板框、布局、走线和供电电路，形成 150 的[四层航电分电板](../hardware/power-distribution/README.md) |
+| irabud / FUNSKII | 用于[影片与配图](../assets/README.md)的桨保参考模型。公开 STEP 另绘安装外形，改编范围见[署名说明](licensing.md) |
 
-项目将维护自己的改装件、装配、分电板和集成资料，并在发布时标注原机架的具体修订与第三方资料来源。
+[OpenAerial 250](https://github.com/OpenAerial/openaerial250) 关注 250 mm 轴距机型的方案设计和选型。[OpenAerial 360](https://github.com/OpenAerial/openaerial360) 提供激光雷达、双目深度和机载计算集成资料。各项目的板卡、尺寸和验证记录分别维护。

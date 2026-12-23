@@ -4,7 +4,7 @@
 
 [Assembly CAD](mechanical/exports/OpenAerial150.step) · [Drawings](mechanical/drawings/OpenAerial150.pdf) · [Schematic](power-distribution/drawings/OpenAerial150-PDB-schematic.pdf) · [System BOM](bom/OpenAerial150.csv)
 
-Start with the [assembly sequence](../docs/assembly.en.md). Mechanical coordinates use the centre of the main plate's upper face as the origin, in mm, with X forward, Y left and Z up. The PCB has its own coordinate system.
+Start with the [assembly sequence](../docs/assembly.en.md). The XY origin is the centre of the four motor axes projected onto the top of the main plate (Z = 0). Coordinates are in mm, with X forward, Y left and Z up. The PCB has its own coordinate system.
 
 | Directory | Contents |
 | --- | --- |
